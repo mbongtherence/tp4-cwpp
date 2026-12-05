@@ -10,17 +10,9 @@ J'ai activé Microsoft Defender for Storage sur le compte de stockage uniquement
 
 La limite demandée était de 1 Go par mois. Toutefois, le portail Azure imposait un minimum de 10 Go. J'ai donc utilisé la valeur minimale autorisée de 10 Go.
 
-### Capture d'écran Q1 – Configuration de Defender for Storage
-
-![Capture Q1](Q1.png)
-
-### Capture d'écran Q3 – Détection du fichier EICAR
-
-![Capture Q3](Q3.png)
-
-### Capture d'écran Q12 – Suppression du groupe de ressources
-
-![Capture Q12](Q12.png)
+![Capture Q1 – Configuration de Defender for Storage](Q1.png)
+![Capture Q3 – Détection du fichier EICAR](Q3.png)
+![Capture Q12 – Suppression du groupe de ressources](Q12.png)
 
 ### Q2 – Portée de la protection
 
