@@ -11,9 +11,6 @@ J'ai activé Microsoft Defender for Storage sur le compte de stockage uniquement
 La limite demandée était de 1 Go par mois. Toutefois, le portail Azure imposait un minimum de 10 Go. J'ai donc utilisé la valeur minimale autorisée de 10 Go.
 
 ![Capture Q1 – Configuration de Defender for Storage](Q1.png)
-![Capture Q3 – Détection du fichier EICAR](Q3.png)
-![Capture Q12 – Suppression du groupe de ressources](Q12.png)
-
 ### Q2 – Portée de la protection
 
 J'ai activé Defender for Storage sur une seule ressource, soit le compte de stockage `cwpptm2026`, et non sur tout l'abonnement Azure.
@@ -35,7 +32,7 @@ Le fichier EICAR a donc été détecté comme malveillant.
 
 J'ai également téléversé un fichier normal nommé `facture-saine.txt`.
 
-**Capture d'écran Q3 à ajouter ici.**
+![Capture Q3 – Détection du fichier EICAR](Q3.png)
 
 ### Q4 – Alerte de sécurité
 
@@ -128,7 +125,7 @@ Après avoir terminé le laboratoire, j'ai supprimé le groupe de ressources `rg
 
 J'ai vérifié dans la liste des groupes de ressources que `rg-cwpp-tm` n'apparaissait plus.
 
-**Capture d'écran Q12 à ajouter ici :** liste des groupes de ressources après la suppression.
+![Capture Q12 – Suppression du groupe de ressources](Q12.png) liste des groupes de ressources après la suppression.
 
 ## Sources
 
