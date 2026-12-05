@@ -9,8 +9,8 @@ J'ai créé un groupe de ressources nommé `rg-cwpp-tm` dans la région Canada C
 J'ai activé Microsoft Defender for Storage sur le compte de stockage uniquement. J'ai également activé l'analyse des logiciels malveillants lors du téléversement des fichiers (*On-upload malware scanning*).
 
 La limite demandée était de 1 Go par mois. Toutefois, le portail Azure imposait un minimum de 10 Go. J'ai donc utilisé la valeur minimale autorisée de 10 Go.
-
 ![Capture Q1 – Configuration de Defender for Storage](Q1.png)
+
 ### Q2 – Portée de la protection
 
 J'ai activé Defender for Storage sur une seule ressource, soit le compte de stockage `cwpptm2026`, et non sur tout l'abonnement Azure.
@@ -125,6 +125,7 @@ Après avoir terminé le laboratoire, j'ai supprimé le groupe de ressources `rg
 
 J'ai ensuite vérifié dans la liste des groupes de ressources Azure que `rg-cwpp-tm` n'apparaissait plus. Cela confirme que le nettoyage des ressources du laboratoire a été effectué.
 
+ ![Capture Q12 – Suppression du groupe de ressources](Q12.png)
 [Capture Q12 – Suppression du groupe de ressources](https://github.com/mbongtherence/tp4-cwpp/blob/main/Q12.png) ([image](https://github.com/mbongtherence/tp4-cwpp/raw/main/Q12.png)) liste des groupes de ressources après la suppression.
 
 ## Sources
