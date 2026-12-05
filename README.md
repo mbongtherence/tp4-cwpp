@@ -57,7 +57,7 @@ Actions de sécurité à effectuer :
 
 ### Q5 – Délai de détection
 
-Le fichier a été téléversé vers 19 h 04 min 18 s et l'analyse a été enregistrée à 19 h 04 min 20 s UTC, soit environ deux secondes après le téléversement.
+Le fichier a été téléversé vers 19 h 04 min 18 s (heure du Québec). L'analyse a été enregistrée à 00:04:20 UTC, soit 19 h 04 min 20 s au Québec (UTC−5). Le délai de détection était donc d'environ deux secondes.
 
 L'alerte affichait une heure à la minute près. La détection semble donc avoir été très rapide. Ce délai est acceptable pour une PME qui reçoit régulièrement des fichiers de fournisseurs.
 
@@ -121,9 +121,15 @@ En conclusion, Defender for Storage est un choix adapté à cette PME parce qu'i
 
 ### Q12 – Nettoyage des ressources Azure
 
-Après avoir terminé le laboratoire, j'ai supprimé le groupe de ressources `rg-cwpp-tm` dans Azure. Cette opération a supprimé les ressources dépendantes restantes, notamment le système Event Grid.
+Après avoir terminé le laboratoire, j'ai supprimé le groupe de ressources `rg-cwpp-tm` dans Azure. Cette opération a supprimé les ressources qu'il contenait, notamment le compte de stockage et les ressources Event Grid associées.
 
-J'ai vérifié dans la liste des groupes de ressources que `rg-cwpp-tm` n'apparaissait plus.
+J'ai ensuite vérifié dans la liste des groupes de ressources Azure que `rg-cwpp-tm` n'apparaissait plus. Cela confirme que le nettoyage des ressources du laboratoire a été effectué.
+
+**Capture d'écran Q12 – Suppression du groupe de ressources**
+
+![Capture Q12 – Liste des groupes de ressources après la suppression](Q12.png)
+
+*Liste des groupes de ressources après la suppression.*
 
 ![Capture Q12 – Suppression du groupe de ressources](Q12.png) liste des groupes de ressources après la suppression.
 
