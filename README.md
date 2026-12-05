@@ -125,11 +125,6 @@ Après avoir terminé le laboratoire, j'ai supprimé le groupe de ressources `rg
 
 J'ai ensuite vérifié dans la liste des groupes de ressources Azure que `rg-cwpp-tm` n'apparaissait plus. Cela confirme que le nettoyage des ressources du laboratoire a été effectué.
 
-**Capture d'écran Q12 – Suppression du groupe de ressources**
-
-![Capture Q12 – Liste des groupes de ressources après la suppression](Q12.png)
-
-*Liste des groupes de ressources après la suppression.*
 
 ![Capture Q12 – Suppression du groupe de ressources](Q12.png) liste des groupes de ressources après la suppression.
 
