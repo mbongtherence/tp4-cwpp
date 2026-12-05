@@ -133,4 +133,5 @@ J'ai ensuite vérifié dans la liste des groupes de ressources Azure que `rg-cwp
 - Microsoft Learn – Documentation Microsoft Defender for Storage.
 - MITRE ATT&CK – Taint Shared Content (T1080).
 - CISA – Malware Analysis Report 251132, 6 août 2025.
+
 - 
